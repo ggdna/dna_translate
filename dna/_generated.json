@@ -15,7 +15,7 @@
       "ecosystem": null,
       "resolvedVersion": null,
       "via": null,
-      "hash": "0x5f5ce89a81e1d577"
+      "hash": "0x1f214415657baf6c"
     }
   ],
   "claude": {
@@ -34,7 +34,7 @@
     },
     {
       "path": ".pubignore",
-      "hash": "0x54c2c195dad24fee"
+      "hash": "0x7e8ae0dac3e47c37"
     },
     {
       "path": "doc/de/guides/translate-guide.md",
